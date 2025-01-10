@@ -32,3 +32,30 @@ let myObj = {  // => Object , stored in key value pairs
   name : 123,
   class : 'upper',
 }
+
+
+// ==========================================================
+
+// Stack (Primitive) , Heap(Non-Primitive )
+
+// stack 
+// as we get a copy of that variable , the origianl value remains unchanged
+let myName = "uzair"
+let anotherName = myName
+console.log(anotherName);
+anotherName = "atiq"
+console.log(anotherName);
+console.log(myName);
+
+// Heap 
+
+let anotherObj = {
+  name : "uzair",
+  age : 17,
+}
+// as we are refrenced to origianl location so value is changed at original location so orginal value also changes 
+let anotherObj2 = anotherObj
+anotherObj2.age = 45
+console.log(anotherObj.age);
+console.log(anotherObj2.age);
+
