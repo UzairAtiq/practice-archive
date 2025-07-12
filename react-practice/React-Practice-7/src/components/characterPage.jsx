@@ -27,8 +27,8 @@ const CharacterPage = () => {
       {characterData.map((item) => {
          console.log(item);
         return <CharacterCard key={item.id} character={item} />
-})}
-      <Buttons setCount={(newCount) => setSearchParams({page:newCount})} count={count} />
+})}              
+      <Buttons setCount={(newCount) => setSearchParams({page:newCount})} count={count} />  {/* Check this how does the value of new count come */}
         {console.log(count)}
     </div>
    );
