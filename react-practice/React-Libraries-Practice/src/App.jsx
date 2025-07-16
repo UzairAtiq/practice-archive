@@ -5,11 +5,13 @@ import 'bootstrap/dist/css/bootstrap.min.css';
 import './App.css'
 import { AccordionDemo } from './components/check';
 import ButtonShad from './components/ui/buttonShad';
+import { CardDemo } from './components/ui/CardShad';
 
 const App = () => {
-  return ( <div >
+  return ( <div className='bg-gray-950'>
     <AccordionDemo/>
     <ButtonShad/>
+    <CardDemo/>
   </div> );
 }
  
