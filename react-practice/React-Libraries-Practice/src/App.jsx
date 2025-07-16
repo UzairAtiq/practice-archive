@@ -9,6 +9,7 @@ import { CardDemo } from './components/ui/CardShad';
 import { SwitchDemo } from './components/switch';
 import { Alert } from 'bootstrap';
 import { AlertDialogDemo } from './components/ui/newalert';
+import { ModeToggle } from './components/mode-toggle';
 
 const App = () => {
   return ( <div className='bg-gray-950'>
@@ -17,6 +18,7 @@ const App = () => {
     <CardDemo/>
     <SwitchDemo/>
     <AlertDialogDemo/>
+    <ModeToggle/>
   </div> );
 }
  
