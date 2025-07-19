@@ -1,4 +1,8 @@
 import Image from "next/image";
+import Greet from "./components/greet";
+import Counter from "./components/counter";
+import About from "./about/page";
+import Navigation from "./components/navigation";
 
 export default function Home() {
   return (
@@ -12,6 +16,8 @@ export default function Home() {
           height={38}
           priority
         />
+        <Greet/>
+        <Counter/>
         <ol className="font-mono list-inside list-decimal text-sm/6 text-center sm:text-left">
           <li className="mb-2 tracking-[-.01em]">
             Get started by editing{" "}
