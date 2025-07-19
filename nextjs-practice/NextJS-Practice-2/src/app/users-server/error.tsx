@@ -6,7 +6,7 @@ const Error = ({error} : { error : Error }) => {
     console.log(error);
      },[error]);
   return ( 
-<div>Error fetching users data</div>
+<div className="text-amber-300">Error fetching users data</div>
   )
 
  }
