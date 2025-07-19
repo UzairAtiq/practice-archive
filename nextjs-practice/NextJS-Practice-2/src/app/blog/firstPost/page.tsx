@@ -1,6 +1,6 @@
 const FirstPost = () => {
   return ( <div>
-    This is the first POst
+    This is the first POst of the blog
   </div> );
 }
  

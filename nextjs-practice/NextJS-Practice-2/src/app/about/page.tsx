@@ -3,7 +3,7 @@ import { useRouter } from "next/navigation";
 import { useState } from "react";
 const About = () => {
   const router = useRouter();
-  
+  // usig use router we can also change the url if we want it to happen progrmatically
   const [count,setCount] = useState<number>(0);
   let c = count;
   const routerEvent = () => {
@@ -17,7 +17,7 @@ const About = () => {
     }
   }
   return ( <div>
-    <button onClick={routerEvent}>Click</button>
+    <button onClick={routerEvent}>Click me!</button>
   </div> );
 }
  
