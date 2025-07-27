@@ -4,10 +4,10 @@ type mockUser = {
   id: number;
   name: string;
 };
-const authObj = await auth();
-const userObj = await currentUser();
-console.log(authObj,userObj)
 const MockUsers = async () => {
+  const authObj = await auth();
+  const userObj = await currentUser();
+  console.log({authObj,userObj});
   const res = await fetch("https://688593caf52d34140f6a117b.mockapi.io/users");
   const data: mockUser[] = await res.json();
   const formSubmisson = async(formData : FormData) => {
