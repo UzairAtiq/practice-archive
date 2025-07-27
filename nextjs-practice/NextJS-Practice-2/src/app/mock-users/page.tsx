@@ -1,8 +1,12 @@
 import { revalidatePath } from "next/cache";
+import { auth,currentUser } from "@clerk/nextjs/server";
 type mockUser = {
   id: number;
   name: string;
 };
+const authObj = await auth();
+const userObj = await currentUser();
+console.log(authObj,userObj)
 const MockUsers = async () => {
   const res = await fetch("https://688593caf52d34140f6a117b.mockapi.io/users");
   const data: mockUser[] = await res.json();
