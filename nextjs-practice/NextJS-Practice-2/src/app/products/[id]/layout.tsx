@@ -1,4 +1,4 @@
-const ProductLayout = ({children,} : {children: React.ReactNode;}) => {
+const ProductLayout = ({children} : {children: React.ReactNode;}) => {
   return ( <div>
     <h1>Hello world
     </h1>
