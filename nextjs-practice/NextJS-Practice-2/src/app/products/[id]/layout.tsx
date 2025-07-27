@@ -1,7 +1,8 @@
 const ProductLayout = ({children} : {children: React.ReactNode;}) => {
   return ( <div>
-    <h1>Hello world
-    </h1>
+    <div>
+      <h1>This is the Fixed Element</h1>
+    </div>
     {children}</div> );
 }
  
