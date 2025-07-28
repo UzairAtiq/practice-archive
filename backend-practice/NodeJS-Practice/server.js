@@ -19,7 +19,7 @@ if (req.url === "/") {
        filePath = path.join(__dirname,'public','about.html')
   } else {
     res.writeHead(404, { 'Content-Type': 'text/html' });
-    res.end(JSON.stringify("Not Found"));
+    res.end(JSON.stringify("Not Found Page"));
   }
   const data = await fs.readFile(filePath);
   res.setHeader('Content-Type' , 'text/html');
