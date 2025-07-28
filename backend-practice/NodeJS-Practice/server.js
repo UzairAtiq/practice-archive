@@ -26,7 +26,7 @@ if (req.url === "/") {
   res.write(data);
   res.end();
     }else{
-      throw new Error("Method Not allowed");
+      throw new Error("Method Not allowed For Request");
     }
   } catch (error) {
      res.writeHead(500, { "Content-type": "text/html" });
