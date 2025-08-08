@@ -1,4 +1,6 @@
 import { Geist, Geist_Mono } from "next/font/google";
+import {CurrencyProvider} from "./context/currencyContext"
+import 'bootstrap/dist/css/bootstrap.min.css';
 import "./globals.css";
 
 const geistSans = Geist({
@@ -22,7 +24,10 @@ export default function RootLayout({ children }) {
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
-        {children}
+        <CurrencyProvider>
+           {children}
+        </CurrencyProvider>
+       
       </body>
     </html>
   );
