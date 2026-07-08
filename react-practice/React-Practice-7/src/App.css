@@ -1,0 +1,29 @@
+@import "tailwindcss";
+*{
+  background-color: #000814;
+}
+.characterContent{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+img{
+  height: 33rem;
+  width: 25rem;
+  border: 2px solid #ccc5b9;
+  border-radius: 1rem;
+}
+.imageChar{
+  display:flex ;
+  justify-content: center;
+}
+.textHead{
+  color: #ffc300;
+}
+.textSub{
+  color: #dad7cd;
+}
+button{
+  color:#ccc5b9
+}
